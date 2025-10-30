@@ -1,0 +1,77 @@
+/* Layout geral */
+.app {
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Tema escuro */
+.app.dark {
+  background-color: #1e1e1e;
+  color: #eee;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Botão de tema */
+button {
+  background-color: #76c7c0;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s;
+}
+button:hover {
+  background-color: #5bb3aa;
+}
+
+/* Input e select */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Lista de tarefas */
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  background-color: #fff;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+}
+.app.dark li {
+  background-color: #333;
+}
+li.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Progresso */
+#progress {
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+}
